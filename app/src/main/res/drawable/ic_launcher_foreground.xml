@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer decorative analysis grid -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1E293B"
+        android:strokeWidth="1.5"
+        android:pathData="M 24,18 L 84,18 A 6,6 0 0 1 90,24 L 90,84 A 6,6 0 0 1 84,90 L 24,90 A 6,6 0 0 1 18,84 L 18,24 A 6,6 0 0 1 24,18 Z" />
+        
+    <!-- Horizontal and vertical crosshairs representing system measurement/diagnostics -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#3314B8A6"
+        android:strokeWidth="1"
+        android:pathData="M 54,12 L 54,96 M 12,54 L 96,54" />
+
+    <!-- A circular film reel with digital teeth -->
+    <!-- Reel Outer Circle -->
+    <path
+        android:fillColor="#14B8A6"
+        android:pathData="M54,26 c13.25,0 24,10.75 24,24 s-10.75,24 -24,24 s-24,-10.75 -24,-24 s10.75,-24 24,-24 Z M54,34 c-8.84,0 -16,7.16 -16,16 s7.16,16 16,16 s16,-7.16 16,-16 s-7.16,-16 -16,-16 Z" />
+
+    <!-- Reel Central spindle hub -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,45A5,5 0 1,1 54,55A5,5 0 1,1 54,45Z" />
+
+    <!-- Reel Cutouts (4 clean holes for the classic look) -->
+    <path
+        android:fillColor="#090D1A"
+        android:pathData="M54,37A2.5,2.5 0 1,1 54,42A2.5,2.5 0 1,1 54,37Z 
+                          M54,58A2.5,2.5 0 1,1 54,63A2.5,2.5 0 1,1 54,58Z 
+                          M43,50A2.5,2.5 0 1,1 43,55A2.5,2.5 0 1,1 43,50Z 
+                          M65,50A2.5,2.5 0 1,1 65,55A2.5,2.5 0 1,1 65,50Z" />
+
+    <!-- Digital Soundwave Equalizer Bars below the reel -->
+    <!-- Interactive visual frequencies representing stream analysis -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M28,78 h4 v8 h-4 z M36,75 h4 v11 h-4 z M44,72 h4 v14 h-4 z M52,70 h4 v16 h-4 z M60,73 h4 v13 h-4 z M68,76 h4 v10 h-4 z M76,79 h4 v7 h-4 z" />
+
+    <!-- Overlay Diagnostic Graph Line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F43F5E"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 20,40 L 32,35 L 48,45 L 60,30 L 76,42 L 88,25" />
+
+</vector>

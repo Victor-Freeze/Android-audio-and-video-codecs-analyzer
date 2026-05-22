@@ -1,0 +1,6 @@
+{
+  "name": "Codec Analyzer",
+  "description": "Analyze video files and view system codec support, playback acceleration, and detailed stream diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
